@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "API Key Manager",
+    "description": "插件名称"
+  },
+  "appDescription": {
+    "message": "自动识别 AI APIKey、发送更新并进行过期提醒的插件",
+    "description": "插件描述"
+  }
+}
